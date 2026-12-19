@@ -1,0 +1,10 @@
+[210] collision verified and distinguished at [136]
+degrees of resultants 18 24 monic gcd t**5*(t + 1)**5
+verified odd-in-diagonal parts of moments 3 and 6
+direct signed sums: t, u, v -0.3719155264868895588736 1.101752986949363895151 0.6992507178612678282434
+ninth moment -0.001220490708713352220119
+scale 0.1 absolute difference / scale^9 at 1/8 0.002071223262758031
+scale 0.01 absolute difference / scale^9 at 1/8 0.002138334127252062
+scale 0.001 absolute difference / scale^9 at 1/8 0.002139018359871287
+scale 0.0001 absolute difference / scale^9 at 1/8 0.00213902520352959
+scale 1.0e-6 absolute difference / scale^9 at 1/8 0.002139025272650673

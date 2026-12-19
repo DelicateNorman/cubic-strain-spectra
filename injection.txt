@@ -1,0 +1,7 @@
+7 free: 1 nodes
+6 free: 24 nodes
+5 free: 552 nodes
+4 free: 12122 nodes
+3 free: 253491 nodes
+2 free: 5027651 nodes
+94118252 lines, 3339723 orbit matches, 520339 cancellations

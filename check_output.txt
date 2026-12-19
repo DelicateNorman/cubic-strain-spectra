@@ -1,0 +1,4 @@
+second-direction and symmetry controls passed
+Independent five-row subsets through the first row, by flat size: [(5, 6590), (6, 1670), (8, 595)]
+Taylor bounds, size / radius and Lipschitz majorant: 2.4369978867210816e-08 1.3631547306652199e-10 (rounded)
+m3=m5=m7=0 at the certified root; -0.001221 < m9 < -0.001219

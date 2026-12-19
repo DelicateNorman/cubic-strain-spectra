@@ -1,0 +1,1 @@
+Table replay: 5873622 nodes, 89653909 final rays, 2295390 matching rays.
